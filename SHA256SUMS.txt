@@ -1,0 +1,7 @@
+4b3ac72dd3b366186b517573b3467e9d969f504f21feae50a5f5beb289fb87c4  abl_a.img
+2c749dd2e88e93275391f8ff6c804d1f18b24d12bb66d759304047cc8928e136  abl_b.img
+bbd05cf6097ac9b1f89ea29d2542c1b7b67ee46848393895f5a9e43fa1f621e5  efisp.img
+# abl_a = active slot (workspace 0003/68143)
+# abl_b = inactive slot (workspace 0006/63252)
+# efisp = entirely zero-filled at capture
+# Device: OPPO Find N6 CPH2765, ColorOS 17.0.0.101(EX01), Android 17, patch 2026-10-01, slot _a
