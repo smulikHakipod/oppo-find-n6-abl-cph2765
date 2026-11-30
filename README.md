@@ -2,7 +2,7 @@
 
 Raw partition dumps shared for [SuperTurtleDev/gbl_root_canoe](https://github.com/SuperTurtleDev/gbl_root_canoe) issue #102 / #99 (GBL / fake-locked bootloader research on Snapdragon 8 Elite Gen 5).
 
-Realted to [](https://github.com/smulikHakipod/oppo-n6-timer-exploit) as well 
+Realted to [https://github.com/smulikHakipod/oppo-n6-timer-exploit](https://github.com/smulikHakipod/oppo-n6-timer-exploit) as well 
 
 **Device / firmware at capture time**
 
